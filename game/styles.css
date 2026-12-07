@@ -1,0 +1,35 @@
+/* styles.css — the page around the canvas: a dark meadow green so the bright
+   pitch and stands sit in a frame, the canvas centred, nothing else. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0c2014;
+}
+
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  background: #58c24a;
+}
+
+.hint {
+  margin: 0;
+  color: #cfe8c9;
+  font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-align: center;
+}
